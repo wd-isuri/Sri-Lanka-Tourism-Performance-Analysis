@@ -6,6 +6,16 @@ An individual Business Intelligence academic project developed using Microsoft P
 
 The project analyses seven years of tourism data through two interactive dashboards.
 
+## Dashboard Previews
+
+### 1. Tourism Overview
+
+![Tourism Overview](Tourism_Overview.png)
+
+### 2. Source Market Analysis
+
+![Source Market Analysis](Source_Market_Analysis.png)
+
 ## Business Problem
 
 Understanding tourism recovery, seasonal demand, and international source market performance is essential for effective tourism marketing and strategic planning.
